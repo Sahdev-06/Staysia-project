@@ -1,0 +1,102 @@
+body {
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    flex: 1;
+}
+
+/* navbar */
+.navbar {
+    height: 4rem;
+    background-color: #fff;
+}
+
+.navbar-brand {
+    color: #ff385c;
+    font-weight: 700;
+}
+.navbar-brand:hover {
+    color: #ff385c;
+}
+
+.nav-link {
+    color: #222222 !important;
+    font-weight: 500;
+}
+
+
+/* footer  */
+.f-info {
+    background-color: #ebebeb;
+    height: 8rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.f-info-brand {
+    font-size: 1.2rem;
+}
+
+.f-info-social i {
+    font-size: 1.5rem;
+}
+
+.f-info-links a {
+    text-decoration: none;
+    color: #222222;
+}
+
+.f-info-links a:hover {
+    text-decoration: underline;
+}
+
+/* listing card  */
+.listing-card {
+    border: none !important;
+    margin-bottom: 2rem;
+}
+
+.card-img-top {
+    border-radius: 1rem;
+    width: 100%;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 0;
+}
+
+.card-text {
+    font-weight: 400;
+}
+
+.listing-link {
+    text-decoration: none;
+}
+
+.card-img-overlay:hover {
+    background-color: white;
+    opacity: 0.2;
+}
+
+/* show card  */
+.show-img {
+    height: 45vh;
+}
+
+.edit-btn {
+    background-color: #ff385c;
+    border: none;
+}
+
+.edit-btn:hover {
+    background-color: #ff385c;
+    opacity: 0.85;
+}

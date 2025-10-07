@@ -1,0 +1,45 @@
+<% layout('/layouts/boilerplate') -%>
+
+<body>
+    <div class="row offset-3 mt-3">
+        <div class="col-8">
+            <form action="/listings" method="post" novalidate class="needs-validation" enctype="multipart/form-data">
+                <h2>Create New Listing</h2>
+                <div class="mb-3">
+                    <label for="title" class="form-label">Title</label>
+                    <input type="text" name="listing[title]" class="form-control" id="title" required>
+                    <div class="valid-feedback">Title looks good</div>
+                </div>
+                <div class="mb-3">
+                    <label for="description" class="form-label">Description</label>
+                    <textarea type="text" name="listing[description]" class="form-control" id="description" required></textarea>
+                    <div class="invalid-feedback">Please enter a sort description</div>
+                </div>
+                <div class="mb-3">
+                    <label for="image" class="form-label">Upload Image</label>
+                    <input type="file" name="listing[image]" class="form-control" id="image" required>
+                </div>
+                <div class="row">
+                    <div class="mb-3 col-md-4">
+                        <label for="price" class="form-label">Price</label>
+                        <input  name="listing[price]" class="form-control" id="price" required>
+                        <div class="invalid-feedback">Price should be valid.</div>
+                    </div>
+                    <div class="mb-3 col-md-8">
+                        <label for="locaiton" class="form-label">Location</label>
+                        <input type="text" name="listing[location]" class="form-control" id="locaiton" required>
+                        <div class="invalid-feedback">Location should be valid.</div>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="country" class="form-label">Country</label>
+                    <input type="text" name="listing[country]" class="form-control" id="country" required>
+                    <div class="invalid-feedback">Country name should be valid.</div>
+                </div>
+                <button class="btn btn-dark">Add</button>
+            </form>
+        </div>
+    </div>
+    <br><br>
+
+</body>
